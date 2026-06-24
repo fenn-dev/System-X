@@ -1,0 +1,5 @@
+# ninja log v7
+19	138	8040415322811321	CMakeFiles/boo.dir/main.cpp.obj	aae7da1694677d3
+9	140	8040415322710986	CMakeFiles/foo.dir/foo.cpp.obj	d86cda7854941a7d
+140	447	8040415324024221	libfoo.a	6cb15cdfea71aa95
+448	1094	8040415327095414	boo.exe	e4afcc105bd77e29

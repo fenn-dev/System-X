@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/fenn/Desktop/System-X/build/cmake_install.cmake",
+		"C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

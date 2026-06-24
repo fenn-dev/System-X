@@ -1,0 +1,92 @@
+[
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\main.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\main.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/main.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\alloc.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\alloc.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/alloc.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/alloc.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\arch_check.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\arch_check.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/arch_check.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/arch_check.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\cli.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\cli.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/cli.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/cli.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\delay.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\delay.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/delay.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/delay.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\exit.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\exit.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/exit.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/exit.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\free.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\free.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/free.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/free.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\memcpy.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\memcpy.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/memcpy.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/memcpy.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\memset.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\memset.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/memset.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/memset.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\os_check.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\os_check.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/os_check.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/os_check.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\spawn.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\spawn.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/spawn.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/spawn.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\syscall.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\syscall.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/syscall.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/syscall.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\timer.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\timer.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/timer.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/timer.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\calls\\yield.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\calls\\yield.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/calls/yield.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/calls/yield.cpp.obj"
+},
+{
+  "directory": "C:/Users/fenn/Desktop/System-X/build",
+  "command": "c:\\msys64\\ucrt64\\bin\\g++.exe -IC:/Users/fenn/Desktop/System-X/include -IC:/Users/fenn/Desktop/System-X/Dependencies/sysmacro/include -g -std=c++23 -flto=auto -fno-fat-lto-objects -o CMakeFiles\\systemx.dir\\src\\SetupFromFile.cpp.obj -c C:\\Users\\fenn\\Desktop\\System-X\\src\\SetupFromFile.cpp",
+  "file": "C:/Users/fenn/Desktop/System-X/src/SetupFromFile.cpp",
+  "output": "C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir/src/SetupFromFile.cpp.obj"
+}
+]

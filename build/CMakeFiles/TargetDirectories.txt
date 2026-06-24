@@ -1,0 +1,13 @@
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/systemx.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/edit_cache.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/rebuild_cache.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/list_install_components.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/install.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/install/local.dir
+C:/Users/fenn/Desktop/System-X/build/CMakeFiles/install/strip.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/edit_cache.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/rebuild_cache.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/list_install_components.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/install.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/install/local.dir
+C:/Users/fenn/Desktop/System-X/build/Dependencies/sysmacro/CMakeFiles/install/strip.dir

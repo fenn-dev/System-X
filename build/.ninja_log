@@ -1,0 +1,17 @@
+# ninja log v7
+33	465	8040406836238693	CMakeFiles/systemx.dir/src/calls/alloc.cpp.obj	96dd11d1dd07da1d
+99	463	8040406836912126	CMakeFiles/systemx.dir/src/calls/os_check.cpp.obj	40147bb4f955865c
+73	504	8040406836666232	CMakeFiles/systemx.dir/src/calls/free.cpp.obj	b69bb097cafd8d88
+83	305	8040406836736563	CMakeFiles/systemx.dir/src/calls/memcpy.cpp.obj	583de3038f2bcc9c
+60	382	8040406836525037	CMakeFiles/systemx.dir/src/calls/exit.cpp.obj	d5a4cd1b5d7d0f1b
+90	366	8040406836821917	CMakeFiles/systemx.dir/src/calls/memset.cpp.obj	57cc8a5690ebaa2b
+32	299	8040410691497724	CMakeFiles/systemx.dir/src/calls/cli.cpp.obj	1c354002ea2c8679
+39	407	8040406836303986	CMakeFiles/systemx.dir/src/calls/arch_check.cpp.obj	c5f9ebba59d2861d
+108	2270	8040406837003805	CMakeFiles/systemx.dir/src/calls/spawn.cpp.obj	2654125da052c0c8
+137	2172	8040406837295656	CMakeFiles/systemx.dir/src/calls/yield.cpp.obj	39539e6a544cf5f3
+116	2132	8040406837079294	CMakeFiles/systemx.dir/src/calls/syscall.cpp.obj	e6bf0374909123da
+126	2369	8040406837185194	CMakeFiles/systemx.dir/src/calls/timer.cpp.obj	dd9d5ece023bc842
+53	2334	8040406836444718	CMakeFiles/systemx.dir/src/calls/delay.cpp.obj	d67890a44ff47e82
+28	1446	8040395782951982	CMakeFiles/systemx.dir/src/SetupFromFile.cpp.obj	7ea26db336b0b72c
+27	3402	8040406836192858	CMakeFiles/systemx.dir/src/main.cpp.obj	85205db8673a3f07
+300	1214	8040410694172725	systemx.exe	aed622c62aacae9

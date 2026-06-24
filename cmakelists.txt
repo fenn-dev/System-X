@@ -1,0 +1,92 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(System-X VERSION 0.1.0 LANGUAGES CXX)
+
+# Default to Release if not specified
+if(NOT CMAKE_BUILD_TYPE)
+    set(CMAKE_BUILD_TYPE Release CACHE STRING "Build type" FORCE)
+endif()
+
+# Enforce C++23 for all targets
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+# -----------------------------------------------------------------------------
+# Dependency Management (Dynamic)
+# -----------------------------------------------------------------------------
+set(DEPENDENCIES_DIR "${CMAKE_CURRENT_SOURCE_DIR}/Dependencies")
+set(LINKED_DEPENDENCY_TARGETS "")
+
+if(IS_DIRECTORY "${DEPENDENCIES_DIR}")
+    file(GLOB CHILD_CMAKELISTS "${DEPENDENCIES_DIR}/*/CMakeLists.txt")
+
+    foreach(CMA_PATH ${CHILD_CMAKELISTS})
+        get_filename_component(DEP_SUBDIR "${CMA_PATH}" DIRECTORY)
+        get_filename_component(DEP_NAME "${DEP_SUBDIR}" NAME)
+        
+        message(STATUS "Dependency detected: ${DEP_NAME}")
+        add_subdirectory("${DEP_SUBDIR}")
+        
+        # We assume the library name inside the dependency project 
+        # matches its folder name (e.g., 'os_macro' target in 'os_macro' folder)
+        list(APPEND LINKED_DEPENDENCY_TARGETS "${DEP_NAME}")
+    endforeach()
+endif()
+
+# -----------------------------------------------------------------------------
+# Main Executable Target
+# -----------------------------------------------------------------------------
+set(SYSTEMX_SOURCES
+    src/main.cpp
+    
+    src/calls/alloc.cpp
+    src/calls/arch_check.cpp
+    src/calls/cli.cpp
+    src/calls/delay.cpp
+    src/calls/exit.cpp
+    src/calls/free.cpp
+    src/calls/memcpy.cpp
+    src/calls/memset.cpp
+    src/calls/os_check.cpp
+    src/calls/spawn.cpp
+    src/calls/syscall.cpp
+    src/calls/timer.cpp
+    src/calls/yield.cpp
+    src/SetupFromFile.cpp
+)
+
+file(GLOB_RECURSE SYSTEMX_HEADERS include/*.h include/*.hpp)
+
+if(SYSTEMX_SOURCES)
+    add_executable(systemx ${SYSTEMX_SOURCES} ${SYSTEMX_HEADERS})
+else()
+    add_executable(systemx src/main.cpp)
+    target_compile_definitions(systemx PRIVATE SYSTEMX_PLACEHOLDER=1)
+endif()
+
+# Include directories
+target_include_directories(systemx PRIVATE "${CMAKE_SOURCE_DIR}/include")
+
+# Link discovered dependencies
+foreach(TARGET_NAME ${LINKED_DEPENDENCY_TARGETS})
+    if(TARGET ${TARGET_NAME})
+        target_link_libraries(systemx PRIVATE ${TARGET_NAME})
+    endif()
+endforeach()
+
+# LTO Optimization
+include(CheckIPOSupported)
+check_ipo_supported(RESULT lto_supported OUTPUT error)
+if(lto_supported)
+    set_property(TARGET systemx PROPERTY INTERPROCEDURAL_OPTIMIZATION TRUE)
+endif()
+
+# -----------------------------------------------------------------------------
+# Installation
+# -----------------------------------------------------------------------------
+install(TARGETS systemx RUNTIME DESTINATION bin)
+
+message(STATUS "Project: ${PROJECT_NAME} v${PROJECT_VERSION}")
+message(STATUS "Build type: ${CMAKE_BUILD_TYPE}")
